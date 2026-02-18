@@ -1,7 +1,6 @@
 import "./App.css";
 import BottomNav from "./BottomNav";
 import img from "./pic.png";
-import pics from './finder.png';
 import pic from './assests/craftp.jpg'
 import file from './assests/eternal.png'
 
