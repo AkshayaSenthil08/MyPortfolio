@@ -181,8 +181,90 @@ function App() {
 
   <div className="cards project-ui">
 
-    {/* CARD 1 */}
+  
+   <div className="card railway-card">
+  <div className="h3">
+ <h3>MENTAL HEALTH MANAGEMENT </h3>
+  </div>
+  <div className="imgs">
+    <img
+    src="https://images.indianexpress.com/2022/02/mental-health_1200_gettyimages.jpg"
+      alt="train"
+    />
+  </div>
+  <div className="railway-content">
+    <p>
+     Developed a full stack web application manage mental health
+services. Implemented secure user authentication and authorization, role-based access for users, admins, and
+counsellors, and an appointment booking and management system.
+    </p>
+  </div>
+ <div className="railway-actions">
+  <a
+    href="https://mental-health-jn7c.vercel.app/"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="action-btn"
+  >
+    ▶
+  </a>
+
+  <a
+    href="https://github.com/AkshayaSenthil08/Mental-Health"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="action-btn"
+  >
+    {"</>"}
+  </a>
+</div>
+
+  <div className="railway-tech">
+    React ,Node JS<br />  Express JS <br></br> Mongo DB
+  </div>
+</div>
    
+    <div className="card railway-card">
+  <div className="h3">
+ <h3>BASIC CRUD </h3>
+  </div>
+  <div className="imgs">
+    <img
+    src="https://www.shutterstock.com/image-illustration/crud-acronym-create-read-update-600nw-2491959959.jpg"
+      alt="train"
+    />
+  </div>
+  <div className="railway-content">
+    <p>
+     Developed a full stack web application manage mental health
+services. Implemented secure user authentication and authorization, role-based access for users, admins, and
+counsellors, and an appointment booking and management system.
+    </p>
+  </div>
+ <div className="railway-actions">
+  <a
+    href="https://task-amber-zeta.vercel.app/"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="action-btn"
+  >
+    ▶
+  </a>
+
+  <a
+    href="https://github.com/AkshayaSenthil08/task"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="action-btn"
+  >
+    {"</>"}
+  </a>
+</div>
+
+  <div className="railway-tech">
+    React ,Node JS<br />  Express JS <br></br> Mongo DB
+  </div>
+</div>
  <div className="card railway-card">
   <div className="h3">
  <h3>RAILWAY TICKET BOOKING</h3>
@@ -224,46 +306,6 @@ PNR status via client-side logic
   </div>
 </div>
 
-<div className="card railway-card">
-  <div className="h3">
- <h3>MOVIE FINDER APP</h3>
-  </div>
-  <div className="imgs">
-    <img
-    src={pics}
-      alt="train"
-    />
-  </div>
-  <div className="railway-content">
-    <p>
-    A JavaScript-based web application to search, view, and explore movies using OMDb/TMDB API with dynamic
-search, poster display, and responsive UI
-    </p>
-  </div>
- <div className="railway-actions">
-  <a
-    href="https://movie-finder-sepia.vercel.app/"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="action-btn"
-  >
-    ▶
-  </a>
-
-  <a
-    href="https://github.com/AkshayaSenthil08/Movie-Finder-"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="action-btn"
-  >
-    {"</>"}
-  </a>
-</div>
-
-  <div className="railway-tech">
-    Javascript,Local storage  <br></br> API <br/>React
-  </div>
-</div>
 
  <div className="card railway-card">
   <div className="h3">
