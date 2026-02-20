@@ -32,21 +32,21 @@ function App() {
           <div className="avatar">👩‍💻</div>
     </div>
     <div className="hero-contents">
-      <h1 class="hero-title">
-  Hi, I'm <span class="word">Akshaya Senthilkumar</span>
+      <h1 className="hero-title">
+  Hi, I'm <span className="word">Akshaya Senthilkumar</span>
 </h1>
- <div class="role-container">
- <span class="bracket">&lt;</span>
+ <div className="role-container">
+ <span className="bracket">&lt;</span>
 
-  <div class="role-wrapper">
-    <ul class="role-list">
+  <div className="role-wrapper">
+    <ul className="role-list">
       <li>Software Developer</li>
       <li>IT Graduate</li>
       <li>Frontend Developer</li>
     </ul>
   </div>
 
-   <span class="bracket">/&gt;</span>
+   <span className="bracket">/&gt;</span>
 </div>
  <p>
       Passionate about building clean UI and scalable web applications.
@@ -432,96 +432,106 @@ Eternal Project is a clean, modern multi-section landing page showcasing service
 </div>
 
   
-     <section className="contact-section" id="contact">
+   <section className="contact-section" id="contact">
   <div className="contact-wrapper">
 
-   
     <div className="contact-form">
-    <div className="nebula-input">
-  <input
-    type="text"
-    className="input"
-    placeholder=" "
-    autoComplete="off"
-  />
-  <label className="user-label">Name</label>
 
-  <div className="nebula-particle" style={{ "--x": 0.2, "--y": -0.4, "--delay": "0.1s" }} />
-  <div className="nebula-particle" style={{ "--x": 0.5, "--y": -0.2, "--delay": "0.3s" }} />
-  <div className="nebula-particle" style={{ "--x": 0.3, "--y": 0.3, "--delay": "0.5s" }} />
-  <div className="nebula-particle" style={{ "--x": 0.7, "--y": 0.1, "--delay": "0.2s" }} />
-  <div className="nebula-particle" style={{ "--x": 0.1, "--y": -0.7, "--delay": "0.4s" }} />
-  <div className="nebula-particle" style={{ "--x": 0.6, "--y": 0.4, "--delay": "0.6s" }} />
-</div>
+      {/* NAME */}
+      <div className="nebula-input">
+        <input
+          type="text"
+          id="name"
+          name="name"
+          className="input"
+          placeholder=" "
+          autoComplete="off"
+        />
+        <label htmlFor="name" className="user-label">Name</label>
 
+        <div className="nebula-particle" style={{ "--x": 0.2, "--y": -0.4, "--delay": "0.1s" }} />
+        <div className="nebula-particle" style={{ "--x": 0.5, "--y": -0.2, "--delay": "0.3s" }} />
+        <div className="nebula-particle" style={{ "--x": 0.3, "--y": 0.3, "--delay": "0.5s" }} />
+        <div className="nebula-particle" style={{ "--x": 0.7, "--y": 0.1, "--delay": "0.2s" }} />
+        <div className="nebula-particle" style={{ "--x": 0.1, "--y": -0.7, "--delay": "0.4s" }} />
+        <div className="nebula-particle" style={{ "--x": 0.6, "--y": 0.4, "--delay": "0.6s" }} />
+      </div>
 
-       <div className="nebula-input">
-  <input
-    type="text"
-    className="input"
-    placeholder=" "
-    autoComplete="off"
-  />
-  <label className="user-label">Mail ID</label>
+      {/* EMAIL */}
+      <div className="nebula-input">
+        <input
+          type="email"
+          id="email"
+          name="email"
+          className="input"
+          placeholder=" "
+          autoComplete="off"
+        />
+        <label htmlFor="email" className="user-label">Mail ID</label>
 
-  <div className="nebula-particle" style={{ "--x": 0.2, "--y": -0.4, "--delay": "0.1s" }} />
-  <div className="nebula-particle" style={{ "--x": 0.5, "--y": -0.2, "--delay": "0.3s" }} />
-  <div className="nebula-particle" style={{ "--x": 0.3, "--y": 0.3, "--delay": "0.5s" }} />
-  <div className="nebula-particle" style={{ "--x": 0.7, "--y": 0.1, "--delay": "0.2s" }} />
-  <div className="nebula-particle" style={{ "--x": 0.1, "--y": -0.7, "--delay": "0.4s" }} />
-  <div className="nebula-particle" style={{ "--x": 0.6, "--y": 0.4, "--delay": "0.6s" }} />
-</div>
+        <div className="nebula-particle" style={{ "--x": 0.2, "--y": -0.4, "--delay": "0.1s" }} />
+        <div className="nebula-particle" style={{ "--x": 0.5, "--y": -0.2, "--delay": "0.3s" }} />
+        <div className="nebula-particle" style={{ "--x": 0.3, "--y": 0.3, "--delay": "0.5s" }} />
+        <div className="nebula-particle" style={{ "--x": 0.7, "--y": 0.1, "--delay": "0.2s" }} />
+        <div className="nebula-particle" style={{ "--x": 0.1, "--y": -0.7, "--delay": "0.4s" }} />
+        <div className="nebula-particle" style={{ "--x": 0.6, "--y": 0.4, "--delay": "0.6s" }} />
+      </div>
 
-   <div className="nebula-input nebula-textarea">
-  <textarea
-    className="input textarea"
-    placeholder=" "
-    autoComplete="off"
-    rows="4"
-  ></textarea>
+      {/* MESSAGE */}
+      <div className="nebula-input nebula-textarea">
+        <textarea
+          id="message"
+          name="message"
+          className="input textarea"
+          placeholder=" "
+          autoComplete="off"
+          rows="4"
+        ></textarea>
 
-  <label className="user-label">Message</label>
+        <label htmlFor="message" className="user-label">Message</label>
 
-  <div className="nebula-particle" style={{ "--x": 0.2, "--y": -0.4, "--delay": "0.1s" }} />
-  <div className="nebula-particle" style={{ "--x": 0.5, "--y": -0.2, "--delay": "0.3s" }} />
-  <div className="nebula-particle" style={{ "--x": 0.3, "--y": 0.3, "--delay": "0.5s" }} />
-  <div className="nebula-particle" style={{ "--x": 0.7, "--y": 0.1, "--delay": "0.2s" }} />
-  <div className="nebula-particle" style={{ "--x": 0.1, "--y": -0.7, "--delay": "0.4s" }} />
-  <div className="nebula-particle" style={{ "--x": 0.6, "--y": 0.4, "--delay": "0.6s" }} />
+        <div className="nebula-particle" style={{ "--x": 0.2, "--y": -0.4, "--delay": "0.1s" }} />
+        <div className="nebula-particle" style={{ "--x": 0.5, "--y": -0.2, "--delay": "0.3s" }} />
+        <div className="nebula-particle" style={{ "--x": 0.3, "--y": 0.3, "--delay": "0.5s" }} />
+        <div className="nebula-particle" style={{ "--x": 0.7, "--y": 0.1, "--delay": "0.2s" }} />
+        <div className="nebula-particle" style={{ "--x": 0.1, "--y": -0.7, "--delay": "0.4s" }} />
+        <div className="nebula-particle" style={{ "--x": 0.6, "--y": 0.4, "--delay": "0.6s" }} />
 
-   <button className="send">
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span> Send
-</button>
-</div>
-
+        <button type="submit" className="send">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          Send
+        </button>
+      </div>
 
     </div>
 
-  
+    {/* CONTACT INFO */}
     <div className="contact-info">
       <div className="info-row">
         <span>@</span>
         <p>itaakshayas@gmail.com</p>
       </div>
 
-
       <div className="info-row">
         <span>📞</span>
         <p>+91 9344528302</p>
       </div>
 
-    
-
       <div className="socials">
         <a href="https://www.linkedin.com/in/akshaya-s-it/">
-        <img src="https://i.pinimg.com/736x/2d/6f/cb/2d6fcb4ffd51802b261abd7e0d5d2b05.jpg" alt="" />
-        
+          <img
+            src="https://i.pinimg.com/736x/2d/6f/cb/2d6fcb4ffd51802b261abd7e0d5d2b05.jpg"
+            alt="LinkedIn"
+          />
         </a>
         <a href="https://github.com/Akshayasenthilkumar-08">
-        <img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" alt="" />
+          <img
+            src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png"
+            alt="GitHub"
+          />
         </a>
       </div>
     </div>
