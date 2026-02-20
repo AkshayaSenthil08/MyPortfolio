@@ -282,7 +282,7 @@ PNR status via client-side logic
   </div>
  <div className="railway-actions">
   <a
-    href="https://railway-reservation-neon.vercel.app/"
+    href="https://railway-reservation-nu.vercel.app/"
     target="_blank"
     rel="noopener noreferrer"
     className="action-btn"
